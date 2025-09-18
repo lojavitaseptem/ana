@@ -1,0 +1,169 @@
+{
+  "brand": {
+    "name": "Restaurante da Dona Ana",
+    "tagline": "Sabor que vem do coração",
+    "mission": "Proporcionar experiências gastronômicas únicas com pratos tradicionais e modernos, mantendo a tradição familiar e o amor pela culinária autêntica.",
+    "vision": "Ser reconhecido como o restaurante familiar mais acolhedor da região, referência em culinária tradicional com toque moderno.",
+    "values": [
+      "Tradição familiar",
+      "Qualidade dos ingredientes",
+      "Atendimento personalizado",
+      "Ambiente aconchegante",
+      "Inovação na culinária",
+      "Sustentabilidade"
+    ]
+  },
+  "visualIdentity": {
+    "logo": {
+      "primary": "restaurante.png",
+      "secondary": "restaurante.png",
+      "monochrome": "restaurante.png",
+      "favicon": "restaurante.png",
+      "appleTouchIcon": "restaurante.png"
+    },
+    "colors": {
+      "primary": {
+        "terracotta": "#C75A31",
+        "terracottaLight": "#D3693B",
+        "terracottaDark": "#B84A2A"
+      },
+      "secondary": {
+        "darkGreen": "#234127",
+        "greenLight": "#2D5A32",
+        "greenDark": "#1A2F1D"
+      },
+      "neutral": {
+        "cream": "#FFF7ED",
+        "white": "#FFFFFF",
+        "grayLight": "#F5F5F5",
+        "gray": "#666666",
+        "grayDark": "#333333"
+      },
+      "accent": {
+        "gold": "#D4AF37",
+        "goldLight": "#E6C547",
+        "goldDark": "#B8941F"
+      }
+    },
+    "typography": {
+      "primary": {
+        "font": "Playfair Display",
+        "weights": ["400", "500", "600", "700"],
+        "usage": "Títulos, headlines, elementos de destaque"
+      },
+      "secondary": {
+        "font": "Poppins",
+        "weights": ["300", "400", "500", "600", "700"],
+        "usage": "Corpo do texto, botões, navegação"
+      },
+      "accent": {
+        "font": "Dancing Script",
+        "weights": ["400", "700"],
+        "usage": "Elementos decorativos, assinaturas"
+      }
+    },
+    "spacing": {
+      "xs": "0.25rem",
+      "sm": "0.5rem",
+      "md": "1rem",
+      "lg": "1.5rem",
+      "xl": "2rem",
+      "xxl": "3rem",
+      "xxxl": "4rem"
+    },
+    "borderRadius": {
+      "small": "8px",
+      "medium": "12px",
+      "large": "16px",
+      "xlarge": "20px",
+      "xxlarge": "24px"
+    }
+  },
+  "toneOfVoice": {
+    "personality": [
+      "Acolhedor",
+      "Tradicional",
+      "Moderno",
+      "Familiar",
+      "Autêntico",
+      "Carinhoso"
+    ],
+    "communication": {
+      "style": "Conversacional e acolhedor",
+      "tone": "Quente e familiar",
+      "language": "Português brasileiro informal",
+      "examples": {
+        "welcome": "Bem-vindo à nossa casa!",
+        "menu": "Nossos pratos especiais",
+        "delivery": "Entregamos em toda a cidade",
+        "contact": "Estamos aqui para você"
+      }
+    }
+  },
+  "imagery": {
+    "style": "Fotografia natural e acolhedora",
+    "mood": "Quente, familiar, autêntico",
+    "composition": "Close-ups de pratos, ambiente aconchegante, ingredientes frescos",
+    "filters": "Tons quentes, saturação moderada, contraste suave",
+    "subjects": [
+      "Pratos tradicionais",
+      "Ingredientes frescos",
+      "Ambiente do restaurante",
+      "Equipe cozinhando",
+      "Clientes felizes",
+      "Detalhes decorativos"
+    ]
+  },
+  "messaging": {
+    "headlines": {
+      "hero": "Sabor que vem do coração",
+      "menu": "Nossos pratos especiais",
+      "about": "Uma história de tradição e sabor",
+      "contact": "Estamos aqui para você"
+    },
+    "descriptions": {
+      "short": "Restaurante familiar com pratos tradicionais e modernos",
+      "medium": "Descubra o Restaurante da Dona Ana! Pratos tradicionais e modernos, ambiente aconchegante e atendimento personalizado.",
+      "long": "Há mais de 20 anos, o Restaurante da Dona Ana vem proporcionando experiências gastronômicas únicas. Com pratos tradicionais e modernos, ingredientes frescos e muito amor no preparo, criamos um ambiente acolhedor onde cada cliente se sente em casa."
+    },
+    "cta": {
+      "primary": "Fazer Pedido",
+      "secondary": "Ver Cardápio",
+      "tertiary": "Entrar em Contato"
+    }
+  },
+  "applications": {
+    "website": {
+      "header": "Logo + navegação limpa",
+      "footer": "Informações de contato + redes sociais",
+      "buttons": "Estilo consistente com cores da marca",
+      "forms": "Design moderno e funcional"
+    },
+    "socialMedia": {
+      "profile": "Logo + foto de capa do restaurante",
+      "posts": "Fotos de pratos + descrições acolhedoras",
+      "stories": "Behind the scenes + promoções"
+    },
+    "delivery": {
+      "iFood": "Perfil otimizado com fotos profissionais",
+      "UberEats": "Cardápio organizado e descrições atrativas",
+      "Rappi": "Preços competitivos e promoções"
+    }
+  },
+  "guidelines": {
+    "do": [
+      "Usar sempre as cores da marca",
+      "Manter tom acolhedor e familiar",
+      "Destacar ingredientes frescos",
+      "Mostrar ambiente aconchegante",
+      "Usar fotos de alta qualidade"
+    ],
+    "dont": [
+      "Usar cores que não sejam da marca",
+      "Tom formal ou distante",
+      "Fotos de baixa qualidade",
+      "Designs muito modernos ou frios",
+      "Textos muito longos"
+    ]
+  }
+}

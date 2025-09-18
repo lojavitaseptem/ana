@@ -1,0 +1,87 @@
+{
+  "name": "Restaurante da Dona Ana",
+  "short_name": "Dona Ana",
+  "description": "Restaurante familiar com pratos tradicionais e modernos, ambiente aconchegante e delivery rápido.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF7ED",
+  "theme_color": "#C75A31",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": ["food", "restaurant", "delivery"],
+  "icons": [
+    {
+      "src": "restaurante.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/images/screenshot-mobile-1.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/assets/images/screenshot-mobile-2.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/assets/images/screenshot-desktop-1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Cardápio",
+      "short_name": "Cardápio",
+      "description": "Acesse nosso cardápio completo",
+      "url": "/cardapio.html",
+      "icons": [
+        {
+          "src": "/assets/images/shortcut-menu.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Fazer Pedido",
+      "short_name": "Pedido",
+      "description": "Faça seu pedido pelo WhatsApp",
+      "url": "/cardapio.html#pedido",
+      "icons": [
+        {
+          "src": "/assets/images/shortcut-order.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Contato",
+      "short_name": "Contato",
+      "description": "Entre em contato conosco",
+      "url": "/#contato",
+      "icons": [
+        {
+          "src": "/assets/images/shortcut-contact.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://vitasepteme.github.io/ana/manifest.json"
+    }
+  ],
+  "prefer_related_applications": false
+}

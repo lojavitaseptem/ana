@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante da Dona Ana | Culinária Tradicional e Moderna | Delivery e Balcão</title>
+    <meta name="description" content="Descubra o Restaurante da Dona Ana! Pratos tradicionais e modernos, ambiente aconchegante, delivery rápido e atendimento personalizado. Faça seu pedido online!">
+    <meta name="keywords" content="restaurante, dona ana, culinária tradicional, delivery, comida caseira, ambiente familiar, pratos italianos, comida brasileira, pedido online">
+    <meta name="author" content="Restaurante da Dona Ana">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="pt-BR">
+    <meta name="theme-color" content="#C75A31">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:title" content="Restaurante da Dona Ana | Culinária Tradicional e Moderna">
+    <meta property="og:description" content="Descubra o Restaurante da Dona Ana! Pratos tradicionais e modernos, ambiente aconchegante, delivery rápido e atendimento personalizado.">
+    <meta property="og:url" content="https://vitasepteme.github.io/ana/">
+    <meta property="og:site_name" content="Restaurante da Dona Ana">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://vitasepteme.github.io/ana/assets/images/og-home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@restaurantedadonaana">
+    <meta name="twitter:creator" content="@restaurantedadonaana">
+    <meta name="twitter:title" content="Restaurante da Dona Ana | Culinária Tradicional e Moderna">
+    <meta name="twitter:description" content="Descubra o Restaurante da Dona Ana! Pratos tradicionais e modernos, ambiente aconchegante, delivery rápido e atendimento personalizado.">
+    <meta name="twitter:image" content="https://vitasepteme.github.io/ana/assets/images/og-home.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://vitasepteme.github.io/ana/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="restaurante.png">
+    <link rel="shortcut icon" type="image/png" href="restaurante.png">
+    <link rel="apple-touch-icon" href="restaurante.png">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de progresso de rolagem -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Background animado -->
+    <div class="animated-background">
+        <div class="particles"></div>
+    </div>
+
+    <!-- Header fixo -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-utensils"></i>
+                <h2>Restaurante da Dona Ana</h2>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link active">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="cardapio.html" class="nav__link">
+                            <i class="fas fa-book-open"></i> Cardápio
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#galeria" class="nav__link">
+                            <i class="fas fa-images"></i> Galeria
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#sobre" class="nav__link">
+                            <i class="fas fa-info-circle"></i> Sobre
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contato" class="nav__link">
+                            <i class="fas fa-phone"></i> Contato
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="nav__actions">
+                <a href="cardapio.html" class="btn btn--primary">
+                    <i class="fas fa-book-open"></i> Ver Cardápio
+                </a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Bem-vindo ao <span class="highlight">Restaurante da Dona Ana</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Sabores tradicionais preparados com amor e ingredientes frescos. 
+                        Uma experiência gastronômica única em ambiente aconchegante.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="cardapio.html" class="btn btn--primary btn--large">
+                            <i class="fas fa-book-open"></i> Ver Cardápio
+                        </a>
+                        <a href="#contato" class="btn btn--secondary btn--large">
+                            <i class="fas fa-phone"></i> Entre em Contato
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                         alt="Interior aconchegante do Restaurante da Dona Ana" 
+                         class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardápio Section -->
+        <section class="cardapio section" id="cardapio">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">
+                        <i class="fas fa-book-open"></i> Nosso Cardápio
+                    </h2>
+                    <p class="section__subtitle">Pratos preparados com ingredientes frescos e muito carinho</p>
+                    <a href="cardapio.html" class="btn btn--primary btn--large" style="margin-top: 1rem;">
+                        <i class="fas fa-arrow-right"></i> Ver Cardápio Completo
+                    </a>
+                </div>
+
+                <!-- Filtros de categoria -->
+                <div class="cardapio__filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="entradas">Entradas</button>
+                    <button class="filter-btn" data-filter="principais">Pratos Principais</button>
+                    <button class="filter-btn" data-filter="sobremesas">Sobremesas</button>
+                    <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+                </div>
+
+                <!-- Grid de pratos -->
+                <div class="cardapio__grid">
+                    <!-- Entradas -->
+                    <div class="cardapio__item" data-category="entradas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Bruschetta italiana">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Bruschetta Italiana</h3>
+                                <p class="cardapio__description">Pão italiano tostado com tomate, manjericão e azeite extra virgem</p>
+                                <span class="cardapio__price">R$ 18,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="entradas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Salada Caesar">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Salada Caesar</h3>
+                                <p class="cardapio__description">Alface romana, croutons, parmesão e molho caesar artesanal</p>
+                                <span class="cardapio__price">R$ 22,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pratos Principais -->
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Risotto de cogumelos">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Risotto de Cogumelos</h3>
+                                <p class="cardapio__description">Arroz arbóreo cremoso com mix de cogumelos e parmesão</p>
+                                <span class="cardapio__price">R$ 45,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Salmão grelhado">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Salmão Grelhado</h3>
+                                <p class="cardapio__description">Salmão fresco grelhado com legumes e molho de ervas</p>
+                                <span class="cardapio__price">R$ 52,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Penne ao molho pesto">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Penne ao Molho Pesto</h3>
+                                <p class="cardapio__description">Massa penne com molho pesto de manjericão e tomate cereja</p>
+                                <span class="cardapio__price">R$ 38,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sobremesas -->
+                    <div class="cardapio__item" data-category="sobremesas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Tiramisu">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Tiramisu</h3>
+                                <p class="cardapio__description">Sobremesa italiana clássica com café e mascarpone</p>
+                                <span class="cardapio__price">R$ 24,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="sobremesas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Pudim de leite">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Pudim de Leite</h3>
+                                <p class="cardapio__description">Pudim caseiro com calda de caramelo</p>
+                                <span class="cardapio__price">R$ 16,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bebidas -->
+                    <div class="cardapio__item" data-category="bebidas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Suco natural">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Sucos Naturais</h3>
+                                <p class="cardapio__description">Laranja, maracujá, abacaxi, morango e outras frutas</p>
+                                <span class="cardapio__price">R$ 12,90</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="bebidas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Café expresso">
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Café Expresso</h3>
+                                <p class="cardapio__description">Café especial torrado e moído na hora</p>
+                                <span class="cardapio__price">R$ 6,90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Galeria Section -->
+        <section class="galeria section" id="galeria">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Nossa Galeria</h2>
+                    <p class="section__subtitle">Conheça o ambiente aconchegante do nosso restaurante</p>
+                </div>
+
+                <div class="galeria__grid">
+                    <div class="galeria__item" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Interior do restaurante">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="galeria__item" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Mesa decorada">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="galeria__item" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Cozinha do restaurante">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="galeria__item" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Prato de massa">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="galeria__item" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Sobremesa">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="galeria__item" data-index="5">
+                        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Ambiente externo">
+                        <div class="galeria__overlay">
+                            <span class="galeria__icon">🔍</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos Section -->
+        <section class="depoimentos section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">O que nossos clientes dizem</h2>
+                    <p class="section__subtitle">Experiências reais de quem já nos visitou</p>
+                </div>
+
+                <div class="depoimentos__slider">
+                    <div class="slider__container">
+                        <div class="slider__track" id="slider-track">
+                            <div class="slider__slide active">
+                                <div class="depoimento__card">
+                                    <div class="depoimento__content">
+                                        <p>"Ambiente aconchegante e comida deliciosa! O atendimento é excepcional. Recomendo a todos!"</p>
+                                    </div>
+                                    <div class="depoimento__author">
+                                        <div class="author__avatar">
+                                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                                 alt="Maria Silva">
+                                        </div>
+                                        <div class="author__info">
+                                            <h4>Maria Silva</h4>
+                                            <span>Cliente há 2 anos</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slider__slide">
+                                <div class="depoimento__card">
+                                    <div class="depoimento__content">
+                                        <p>"O melhor restaurante da cidade! Pratos saborosos e ambiente perfeito para um jantar romântico."</p>
+                                    </div>
+                                    <div class="depoimento__author">
+                                        <div class="author__avatar">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                                 alt="João Santos">
+                                        </div>
+                                        <div class="author__info">
+                                            <h4>João Santos</h4>
+                                            <span>Cliente há 1 ano</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slider__slide">
+                                <div class="depoimento__card">
+                                    <div class="depoimento__content">
+                                        <p>"Família toda adora! Crianças se divertem e adultos aproveitam a excelente gastronomia."</p>
+                                    </div>
+                                    <div class="depoimento__author">
+                                        <div class="author__avatar">
+                                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                                 alt="Ana Costa">
+                                        </div>
+                                        <div class="author__info">
+                                            <h4>Ana Costa</h4>
+                                            <span>Cliente há 3 anos</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider__controls">
+                        <button class="slider__btn slider__btn--prev" id="prev-btn" aria-label="Depoimento anterior">
+                            ‹
+                        </button>
+                        <div class="slider__dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                        <button class="slider__btn slider__btn--next" id="next-btn" aria-label="Próximo depoimento">
+                            ›
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Section -->
+        <section class="sobre section" id="sobre">
+            <div class="container">
+                <div class="sobre__content">
+                    <div class="sobre__text">
+                        <div class="section__header">
+                            <h2 class="section__title">Nossa História</h2>
+                            <p class="section__subtitle">A paixão pela culinária que nos move</p>
+                        </div>
+                        
+                        <div class="sobre__story">
+                            <p>
+                                O Restaurante da Dona Ana nasceu do sonho de compartilhar sabores autênticos e tradicionais 
+                                em um ambiente acolhedor. Fundado em 2015, nosso restaurante carrega o nome de nossa matriarca, 
+                                Dona Ana, que ensinou a todos nós o verdadeiro significado da culinária feita com amor.
+                            </p>
+                            
+                            <p>
+                                Cada prato é preparado com ingredientes frescos, selecionados cuidadosamente, e receitas 
+                                que passaram de geração em geração. Nossa equipe é apaixonada por proporcionar experiências 
+                                gastronômicas únicas, onde cada cliente se sente em casa.
+                            </p>
+                            
+                            <p>
+                                Venha conhecer nossa história através dos sabores e se tornar parte da nossa família!
+                            </p>
+                        </div>
+
+                        <div class="sobre__stats">
+                            <div class="stat__item">
+                                <span class="stat__number">8+</span>
+                                <span class="stat__label">Anos de tradição</span>
+                            </div>
+                            <div class="stat__item">
+                                <span class="stat__number">5000+</span>
+                                <span class="stat__label">Clientes satisfeitos</span>
+                            </div>
+                            <div class="stat__item">
+                                <span class="stat__number">50+</span>
+                                <span class="stat__label">Pratos no cardápio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sobre__images">
+                        <div class="sobre__image sobre__image--main">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 alt="Equipe do restaurante">
+                        </div>
+                        <div class="sobre__image sobre__image--secondary">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                 alt="Cozinha do restaurante">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Section -->
+        <section class="contato section" id="contato">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Entre em Contato</h2>
+                    <p class="section__subtitle">Estamos aqui para atendê-lo da melhor forma</p>
+                </div>
+
+                <div class="contato__content">
+                    <div class="contato__info">
+                        <div class="info__card">
+                            <div class="info__icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info__content">
+                                <h3>Endereço</h3>
+                                <p>Rua das Flores, 123<br>Centro - São Paulo, SP<br>CEP: 01234-567</p>
+                            </div>
+                        </div>
+
+                        <div class="info__card">
+                            <div class="info__icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info__content">
+                                <h3>Telefone</h3>
+                                <p>(11) 99999-9999<br>(11) 3333-4444</p>
+                            </div>
+                        </div>
+
+                        <div class="info__card">
+                            <div class="info__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info__content">
+                                <h3>E-mail</h3>
+                                <p>contato@restaurantedadonaana.com.br</p>
+                            </div>
+                        </div>
+
+                        <div class="info__card">
+                            <div class="info__icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info__content">
+                                <h3>Horário de Funcionamento</h3>
+                                <div class="schedule__list">
+                                    <div class="schedule__item">
+                                        <span>Seg - Qui:</span>
+                                        <span>12:00 - 22:00</span>
+                                    </div>
+                                    <div class="schedule__item">
+                                        <span>Sex - Sáb:</span>
+                                        <span>12:00 - 23:00</span>
+                                    </div>
+                                    <div class="schedule__item">
+                                        <span>Domingo:</span>
+                                        <span>12:00 - 21:00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info__card">
+                            <div class="info__icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="info__content">
+                                <h3>Redes Sociais</h3>
+                                <div class="social__links">
+                                    <a href="#" class="social__link" aria-label="Instagram">
+                                        <i class="fab fa-instagram"></i> Instagram
+                                    </a>
+                                    <a href="#" class="social__link" aria-label="Facebook">
+                                        <i class="fab fa-facebook"></i> Facebook
+                                    </a>
+                                    <a href="#" class="social__link" aria-label="WhatsApp">
+                                        <i class="fab fa-whatsapp"></i> WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contato__map">
+                        <div class="map__placeholder">
+                            <div class="map__content">
+                                <span class="map__icon">🗺️</span>
+                                <h3>Google Maps</h3>
+                                <p>Rua das Flores, 123 - Centro, São Paulo</p>
+                                <button class="btn btn--secondary">Ver no Maps</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3>Restaurante da Dona Ana</h3>
+                    <p>Sabores tradicionais em ambiente aconchegante</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__section">
+                        <h4>Menu</h4>
+                        <ul>
+                            <li><a href="#cardapio">Cardápio</a></li>
+                            <li><a href="#reservas">Reservas</a></li>
+                            <li><a href="#galeria">Galeria</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4>Restaurante</h4>
+                        <ul>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                            <li><a href="privacidade.html">Política de Privacidade</a></li>
+                            <li><a href="termos.html">Termos de Uso</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2024 Restaurante da Dona Ana. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal da Galeria -->
+    <div class="modal" id="gallery-modal">
+        <div class="modal__overlay" id="modal-overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modal-close" aria-label="Fechar modal">×</button>
+            <button class="modal__prev" id="modal-prev" aria-label="Imagem anterior">‹</button>
+            <button class="modal__next" id="modal-next" aria-label="Próxima imagem">›</button>
+            <img src="" alt="" id="modal-image">
+        </div>
+    </div>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="#" class="whatsapp-float" id="whatsapp-float" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp whatsapp__icon"></i>
+        <span class="whatsapp__badge" id="whatsapp-badge">1</span>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="seo-implementation.js"></script>
+</body>
+</html>

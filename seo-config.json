@@ -1,0 +1,215 @@
+{
+  "site": {
+    "name": "Restaurante da Dona Ana",
+    "description": "Restaurante familiar com pratos tradicionais e modernos, ambiente aconchegante e atendimento personalizado. Especialidades em culinária italiana e brasileira.",
+    "url": "https://vitasepteme.github.io/ana",
+    "logo": "restaurante.png",
+    "favicon": "restaurante.png",
+    "language": "pt-BR",
+    "country": "BR",
+    "currency": "BRL",
+    "timezone": "America/Sao_Paulo"
+  },
+  "seo": {
+    "title": {
+      "home": "Restaurante da Dona Ana | Culinária Tradicional e Moderna | Delivery e Balcão",
+      "menu": "Cardápio Completo | Restaurante da Dona Ana | Pratos Tradicionais",
+      "about": "Sobre Nós | História da Dona Ana | Restaurante Familiar",
+      "contact": "Contato | Restaurante da Dona Ana | Localização e Horários"
+    },
+    "meta": {
+      "description": {
+        "home": "Descubra o Restaurante da Dona Ana! Pratos tradicionais e modernos, ambiente aconchegante, delivery rápido e atendimento personalizado. Faça seu pedido online!",
+        "menu": "Explore nosso cardápio completo com pratos tradicionais, massas artesanais, carnes grelhadas e sobremesas caseiras. Delivery disponível em toda a cidade!",
+        "about": "Conheça a história da Dona Ana e nossa tradição familiar de mais de 20 anos. Culinária autêntica, ingredientes frescos e muito amor no preparo.",
+        "contact": "Entre em contato com o Restaurante da Dona Ana. Endereço, telefone, horários de funcionamento e delivery. Estamos prontos para atendê-lo!"
+      },
+      "keywords": {
+        "home": "restaurante, dona ana, culinária tradicional, delivery, comida caseira, ambiente familiar, pratos italianos, comida brasileira, pedido online",
+        "menu": "cardápio, pratos tradicionais, massas, carnes, sobremesas, delivery, pedido online, comida caseira, restaurante familiar",
+        "about": "história, tradição familiar, dona ana, culinária autêntica, ingredientes frescos, restaurante familiar, mais de 20 anos",
+        "contact": "contato, endereço, telefone, horários, delivery, localização, restaurante da dona ana"
+      }
+    },
+    "openGraph": {
+      "type": "restaurant",
+      "locale": "pt_BR",
+      "site_name": "Restaurante da Dona Ana",
+      "images": {
+        "home": "/assets/images/og-home.jpg",
+        "menu": "/assets/images/og-menu.jpg",
+        "about": "/assets/images/og-about.jpg",
+        "contact": "/assets/images/og-contact.jpg"
+      }
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "@restaurantedadonaana",
+      "creator": "@restaurantedadonaana"
+    },
+    "structuredData": {
+      "restaurant": {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Restaurante da Dona Ana",
+        "description": "Restaurante familiar com pratos tradicionais e modernos, ambiente aconchegante e atendimento personalizado",
+        "url": "https://vitasepteme.github.io/ana",
+        "telephone": "+55-98-98473-5617",
+        "email": "contato@restaurantedadonaana.com.br",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "RUA RN 2, Qi 16, 15",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "00000-000",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "-23.5505",
+          "longitude": "-46.6333"
+        },
+        "openingHours": [
+          "Mo-Su 11:00-22:00"
+        ],
+        "servesCuisine": ["Italian", "Brazilian", "Traditional"],
+        "priceRange": "$$",
+        "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "PIX"],
+        "currenciesAccepted": "BRL",
+        "hasMenu": "https://vitasepteme.github.io/ana/cardapio.html",
+        "acceptsReservations": false,
+        "deliveryAvailable": true,
+        "takeawayAvailable": true,
+        "image": [
+          "https://vitasepteme.github.io/ana/assets/images/restaurant-exterior.jpg",
+          "https://vitasepteme.github.io/ana/assets/images/restaurant-interior.jpg",
+          "https://vitasepteme.github.io/ana/assets/images/restaurant-kitchen.jpg"
+        ],
+        "logo": "https://vitasepteme.github.io/ana/restaurante.png",
+        "sameAs": [
+          "https://www.facebook.com/restaurantedadonaana",
+          "https://www.instagram.com/restaurantedadonaana",
+          "https://wa.me/5598984735617"
+        ]
+      },
+      "menu": {
+        "@context": "https://schema.org",
+        "@type": "Menu",
+        "name": "Cardápio Restaurante da Dona Ana",
+        "description": "Cardápio completo com pratos tradicionais, massas artesanais, carnes grelhadas e sobremesas caseiras",
+        "url": "https://vitasepteme.github.io/ana/cardapio.html",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "Entradas",
+            "description": "Aperitivos e entradas para começar sua refeição",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "Bruschetta Italiana",
+                "description": "Pão italiano tostado com tomate, manjericão e azeite extra virgem",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "18.90",
+                  "priceCurrency": "BRL"
+                }
+              },
+              {
+                "@type": "MenuItem",
+                "name": "Salada Caesar",
+                "description": "Alface romana, croutons, parmesão e molho caesar artesanal",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "22.90",
+                  "priceCurrency": "BRL"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Pratos Principais",
+            "description": "Pratos principais com carnes, massas e opções vegetarianas",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "Risotto de Cogumelos",
+                "description": "Arroz arbóreo cremoso com mix de cogumelos e parmesão",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "45.90",
+                  "priceCurrency": "BRL"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "organization": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Restaurante da Dona Ana",
+        "url": "https://vitasepteme.github.io/ana",
+        "logo": "https://vitasepteme.github.io/ana/restaurante.png",
+        "description": "Restaurante familiar com tradição de mais de 20 anos",
+        "foundingDate": "2000",
+        "founder": {
+          "@type": "Person",
+          "name": "Dona Ana"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "RUA RN 2, Qi 16, 15",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "00000-000",
+          "addressCountry": "BR"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+55-98-98473-5617",
+          "contactType": "customer service",
+          "availableLanguage": "Portuguese"
+        }
+      }
+    }
+  },
+  "analytics": {
+    "googleAnalytics": {
+      "trackingId": "G-XXXXXXXXXX",
+      "enhancedEcommerce": true,
+      "events": {
+        "purchase": "purchase",
+        "addToCart": "add_to_cart",
+        "removeFromCart": "remove_from_cart",
+        "viewItem": "view_item",
+        "beginCheckout": "begin_checkout"
+      }
+    },
+    "googleTagManager": {
+      "containerId": "GTM-XXXXXXX"
+    },
+    "facebookPixel": {
+      "pixelId": "XXXXXXXXXXXXXXX"
+    }
+  },
+  "performance": {
+    "lazyLoading": true,
+    "imageOptimization": true,
+    "minification": true,
+    "compression": true,
+    "caching": {
+      "static": "1y",
+      "images": "6m",
+      "css": "1m",
+      "js": "1m"
+    }
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/restaurantedadonaana",
+    "instagram": "https://www.instagram.com/restaurantedadonaana",
+    "whatsapp": "https://wa.me/5598984735617",
+    "google": "https://g.page/restaurantedadonaana",
+    "tripadvisor": "https://www.tripadvisor.com.br/Restaurant_Review"
+  }
+}

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Completo | Restaurante da Dona Ana | Pratos Tradicionais</title>
+    <meta name="description" content="Explore nosso cardápio completo com pratos tradicionais, massas artesanais, carnes grelhadas e sobremesas caseiras. Delivery disponível em toda a cidade!">
+    <meta name="keywords" content="cardápio, pratos tradicionais, massas, carnes, sobremesas, delivery, pedido online, comida caseira, restaurante familiar">
+    <meta name="author" content="Restaurante da Dona Ana">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="pt-BR">
+    <meta name="theme-color" content="#C75A31">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:title" content="Cardápio Completo | Restaurante da Dona Ana">
+    <meta property="og:description" content="Explore nosso cardápio completo com pratos tradicionais, massas artesanais, carnes grelhadas e sobremesas caseiras. Delivery disponível!">
+    <meta property="og:url" content="https://vitasepteme.github.io/ana/cardapio.html">
+    <meta property="og:site_name" content="Restaurante da Dona Ana">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://vitasepteme.github.io/ana/assets/images/og-menu.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@restaurantedadonaana">
+    <meta name="twitter:creator" content="@restaurantedadonaana">
+    <meta name="twitter:title" content="Cardápio Completo | Restaurante da Dona Ana">
+    <meta name="twitter:description" content="Explore nosso cardápio completo com pratos tradicionais, massas artesanais, carnes grelhadas e sobremesas caseiras.">
+    <meta name="twitter:image" content="https://vitasepteme.github.io/ana/assets/images/og-menu.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://vitasepteme.github.io/ana/cardapio.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="restaurante.png">
+    <link rel="shortcut icon" type="image/png" href="restaurante.png">
+    <link rel="apple-touch-icon" href="restaurante.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de progresso de rolagem -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Background animado -->
+    <div class="animated-background">
+        <div class="particles"></div>
+    </div>
+
+    <!-- Header fixo -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-utensils"></i>
+                <h2>Restaurante da Dona Ana</h2>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                         <a href="index.html" class="nav__link">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="cardapio.html" class="nav__link active">
+                            <i class="fas fa-book-open"></i> Cardápio
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="index.html#galeria" class="nav__link">
+                            <i class="fas fa-images"></i> Galeria
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="index.html#sobre" class="nav__link">
+                            <i class="fas fa-info-circle"></i> Sobre
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="index.html#contato" class="nav__link">
+                            <i class="fas fa-phone"></i> Contato
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="nav__actions">
+                <a href="index.html#contato" class="btn btn--primary">
+                    <i class="fas fa-phone"></i> Entre em Contato
+                </a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero hero--cardapio">
+            <div class="container">
+                <div class="hero__content hero__content--center">
+                    <h1 class="hero__title">
+                        <i class="fas fa-book-open"></i> Nosso Cardápio
+                    </h1>
+                    <p class="hero__subtitle">
+                        Sabores tradicionais preparados com ingredientes frescos e muito carinho. 
+                        Cada prato é uma experiência única de sabor e tradição.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardápio Section -->
+        <section class="cardapio section cardapio--full">
+            <div class="container">
+                <div class="cardapio__layout">
+                    <!-- Sidebar de Categorias -->
+                    <aside class="cardapio__sidebar">
+                        <h3 class="sidebar__title">
+                            <i class="fas fa-list"></i> Categorias
+                        </h3>
+                        <nav class="sidebar__nav">
+                            <button class="sidebar__btn active" data-filter="all">
+                                <i class="fas fa-th"></i>
+                                <span>Todos</span>
+                            </button>
+                            <button class="sidebar__btn" data-filter="entradas">
+                                <i class="fas fa-leaf"></i>
+                                <span>Entradas</span>
+                            </button>
+                            <button class="sidebar__btn" data-filter="principais">
+                                <i class="fas fa-utensils"></i>
+                                <span>Pratos Principais</span>
+                            </button>
+                            <button class="sidebar__btn" data-filter="sobremesas">
+                                <i class="fas fa-ice-cream"></i>
+                                <span>Sobremesas</span>
+                            </button>
+                            <button class="sidebar__btn" data-filter="bebidas">
+                                <i class="fas fa-glass-martini"></i>
+                                <span>Bebidas</span>
+                            </button>
+                        </nav>
+                    </aside>
+
+                    <!-- Conteúdo Principal -->
+                    <div class="cardapio__content">
+                        <!-- Título da Categoria Selecionada -->
+                        <div class="cardapio__header">
+                            <h2 class="cardapio__title" id="cardapio-title">
+                                <i class="fas fa-book-open"></i> Nosso Cardápio
+                            </h2>
+                            <p class="cardapio__subtitle" id="cardapio-subtitle">
+                                Sabores tradicionais preparados com ingredientes frescos e muito carinho
+                            </p>
+                        </div>
+
+                        <!-- Filtros Mobile -->
+                        <div class="cardapio__filters">
+                            <button class="filter-btn active" data-filter="all">
+                                <i class="fas fa-th"></i> Todos
+                            </button>
+                            <button class="filter-btn" data-filter="entradas">
+                                <i class="fas fa-leaf"></i> Entradas
+                            </button>
+                            <button class="filter-btn" data-filter="principais">
+                                <i class="fas fa-utensils"></i> Pratos Principais
+                            </button>
+                            <button class="filter-btn" data-filter="sobremesas">
+                                <i class="fas fa-ice-cream"></i> Sobremesas
+                            </button>
+                            <button class="filter-btn" data-filter="bebidas">
+                                <i class="fas fa-glass-martini"></i> Bebidas
+                            </button>
+                        </div>
+
+                        <!-- Grid de pratos -->
+                <div class="cardapio__grid cardapio__grid--full">
+                     <!-- Entradas -->
+                     <div class="cardapio__item" data-category="entradas">
+                         <div class="cardapio__card">
+                             <div class="cardapio__image">
+                                 <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                      alt="Bruschetta italiana">
+                                 <div class="cardapio__badge">
+                                     <i class="fas fa-leaf"></i> Entrada
+                                 </div>
+                             </div>
+                             <div class="cardapio__content">
+                                 <h3 class="cardapio__name">Bruschetta Italiana</h3>
+                                 <p class="cardapio__description">Pão italiano tostado com tomate, manjericão e azeite extra virgem</p>
+                                 
+                                 <div class="cardapio__options">
+                                     <div class="option__group">
+                                         <label class="option__label">Tamanho:</label>
+                                         <div class="option__choices">
+                                             <label class="option__choice">
+                                                 <input type="radio" name="bruschetta_tamanho" value="pequena" data-price="0">
+                                                 <span>Pequena</span>
+                                             </label>
+                                             <label class="option__choice">
+                                                 <input type="radio" name="bruschetta_tamanho" value="media" data-price="3" checked>
+                                                 <span>Média (+R$ 3,00)</span>
+                                             </label>
+                                             <label class="option__choice">
+                                                 <input type="radio" name="bruschetta_tamanho" value="grande" data-price="6">
+                                                 <span>Grande (+R$ 6,00)</span>
+                                             </label>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 
+                                 <div class="cardapio__price">
+                                     <span class="price__value">R$ 18,90</span>
+                                 </div>
+                                 
+                                 <button class="btn btn--primary btn--add" data-item="Bruschetta Italiana" data-base-price="18.90">
+                                     <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                 </button>
+                             </div>
+                         </div>
+                     </div>
+
+                    <div class="cardapio__item" data-category="entradas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Salada Caesar">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-leaf"></i> Entrada
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Salada Caesar</h3>
+                                <p class="cardapio__description">Alface romana, croutons, parmesão e molho caesar artesanal</p>
+                                
+                                <div class="cardapio__options">
+                                    <div class="option__group">
+                                        <label class="option__label">Proteína extra:</label>
+                                        <div class="option__choices">
+                                            <label class="option__choice">
+                                                <input type="radio" name="caesar_proteina" value="sem" data-price="0" checked>
+                                                <span>Sem proteína extra</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="caesar_proteina" value="frango" data-price="8">
+                                                <span>Frango grelhado (+R$ 8,00)</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="caesar_proteina" value="salmão" data-price="12">
+                                                <span>Salmão grelhado (+R$ 12,00)</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 22,90</span>
+                                </div>
+                                
+                                <button class="btn btn--primary btn--add" data-item="Salada Caesar" data-base-price="22.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="entradas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Carpaccio de salmão">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-leaf"></i> Entrada
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Carpaccio de Salmão</h3>
+                                <p class="cardapio__description">Fatias finas de salmão fresco com rúcula e molho de mostarda</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 28,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Carpaccio de Salmão" data-base-price="28.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pratos Principais -->
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1558030006-450675393462?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Risotto de cogumelos">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-utensils"></i> Principal
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Risotto de Cogumelos</h3>
+                                <p class="cardapio__description">Arroz arbóreo cremoso com mix de cogumelos e parmesão</p>
+                                
+                                <div class="cardapio__options">
+                                    <div class="option__group">
+                                        <label class="option__label">Tamanho:</label>
+                                        <div class="option__choices">
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_tamanho" value="pequeno" data-price="0" checked>
+                                                <span>Pequeno</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_tamanho" value="medio" data-price="5">
+                                                <span>Médio (+R$ 5,00)</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_tamanho" value="grande" data-price="10">
+                                                <span>Grande (+R$ 10,00)</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="option__group">
+                                        <label class="option__label">Extras:</label>
+                                        <div class="option__choices">
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_extras" value="sem" data-price="0" checked>
+                                                <span>Sem extras</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_extras" value="trufas" data-price="15">
+                                                <span>Trufas (+R$ 15,00)</span>
+                                            </label>
+                                            <label class="option__choice">
+                                                <input type="radio" name="risotto_extras" value="camarao" data-price="12">
+                                                <span>Camarão (+R$ 12,00)</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 45,90</span>
+                                </div>
+                                
+                                <button class="btn btn--primary btn--add" data-item="Risotto de Cogumelos" data-base-price="45.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Salmão grelhado">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-utensils"></i> Principal
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Salmão Grelhado</h3>
+                                <p class="cardapio__description">Salmão fresco grelhado com legumes e molho de ervas</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 52,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Salmão Grelhado" data-base-price="52.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Penne ao molho pesto">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-utensils"></i> Principal
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Penne ao Molho Pesto</h3>
+                                <p class="cardapio__description">Massa penne com molho pesto de manjericão e tomate cereja</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 38,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Penne ao Molho Pesto" data-base-price="38.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Frango grelhado">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-utensils"></i> Principal
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Frango Grelhado</h3>
+                                <p class="cardapio__description">Peito de frango grelhado com ervas e acompanhamentos</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 42,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Frango Grelhado" data-base-price="42.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="principais">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Lasanha à bolonhesa">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-utensils"></i> Principal
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Lasanha à Bolonhesa</h3>
+                                <p class="cardapio__description">Massa fresca com molho bolonhesa e queijo gratinado</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 48,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Lasanha à Bolonhesa" data-base-price="48.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sobremesas -->
+                    <div class="cardapio__item" data-category="sobremesas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Tiramisu">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-ice-cream"></i> Sobremesa
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Tiramisu</h3>
+                                <p class="cardapio__description">Sobremesa italiana clássica com café e mascarpone</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 24,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Tiramisu" data-base-price="24.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="sobremesas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Pudim de leite">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-ice-cream"></i> Sobremesa
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Pudim de Leite</h3>
+                                <p class="cardapio__description">Pudim caseiro com calda de caramelo</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 16,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Pudim de Leite" data-base-price="16.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="sobremesas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Cheesecake de frutas vermelhas">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-ice-cream"></i> Sobremesa
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Cheesecake de Frutas Vermelhas</h3>
+                                <p class="cardapio__description">Torta de queijo com calda de frutas vermelhas</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 26,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Cheesecake de Frutas Vermelhas" data-base-price="26.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bebidas -->
+                    <div class="cardapio__item" data-category="bebidas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Suco natural">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-glass-martini"></i> Bebida
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Sucos Naturais</h3>
+                                <p class="cardapio__description">Laranja, maracujá, abacaxi, morango e outras frutas</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 12,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Sucos Naturais" data-base-price="12.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="bebidas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Café expresso">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-glass-martini"></i> Bebida
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Café Expresso</h3>
+                                <p class="cardapio__description">Café especial torrado e moído na hora</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 6,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Café Expresso" data-base-price="6.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cardapio__item" data-category="bebidas">
+                        <div class="cardapio__card">
+                            <div class="cardapio__image">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Vinho tinto">
+                                <div class="cardapio__badge">
+                                    <i class="fas fa-glass-martini"></i> Bebida
+                                </div>
+                            </div>
+                            <div class="cardapio__content">
+                                <h3 class="cardapio__name">Vinho Tinto da Casa</h3>
+                                <p class="cardapio__description">Seleção especial de vinhos nacionais e importados</p>
+                                <div class="cardapio__price">
+                                    <span class="price__value">R$ 35,90</span>
+                                </div>
+                                <button class="btn btn--primary btn--add" data-item="Vinho Tinto da Casa" data-base-price="35.90">
+                                    <i class="fas fa-plus"></i> Adicionar ao Pedido
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    </div> <!-- Fechamento cardapio__content -->
+                </div> <!-- Fechamento cardapio__layout -->
+
+                 <!-- Carrinho de Pedidos -->
+                 <div class="pedido__section">
+                     <div class="pedido__container">
+                         <div class="pedido__header">
+                             <h3>
+                                 <i class="fas fa-shopping-cart"></i> Seu Pedido
+                             </h3>
+                             <button class="btn btn--secondary btn--small" id="limpar-pedido">
+                                 <i class="fas fa-trash"></i> Limpar
+                             </button>
+                         </div>
+                         
+                         <div class="pedido__items" id="pedido-items">
+                             <div class="pedido__empty">
+                                 <i class="fas fa-shopping-cart"></i>
+                                 <p>Seu carrinho está vazio</p>
+                                 <span>Adicione itens do cardápio</span>
+                             </div>
+                         </div>
+                         
+                         <div class="pedido__summary" id="pedido-summary" style="display: none;">
+                             <div class="summary__row">
+                                 <span>Subtotal:</span>
+                                 <span id="subtotal">R$ 0,00</span>
+                             </div>
+                             <div class="summary__row">
+                                 <span>Taxa de entrega:</span>
+                                 <span>R$ 5,00</span>
+                             </div>
+                             <div class="summary__row summary__total">
+                                 <span>Total:</span>
+                                 <span id="total">R$ 5,00</span>
+                             </div>
+                         </div>
+                         
+                         <div class="pedido__form" id="pedido-form" style="display: none;">
+                             <h4>
+                                 <i class="fas fa-user"></i> Dados para Entrega
+                             </h4>
+                             <form id="form-pedido">
+                                 <div class="form__row">
+                                     <div class="form__group">
+                                         <label for="cliente-nome">Nome completo *</label>
+                                         <input type="text" id="cliente-nome" name="nome" required>
+                                     </div>
+                                     <div class="form__group">
+                                         <label for="cliente-telefone">Telefone *</label>
+                                         <input type="tel" id="cliente-telefone" name="telefone" required>
+                                     </div>
+                                 </div>
+                                 
+                                 <div class="form__group">
+                                     <label for="cliente-endereco">Endereço completo *</label>
+                                     <input type="text" id="cliente-endereco" name="endereco" placeholder="Rua, número, bairro, cidade" required>
+                                 </div>
+                                 
+                                 <div class="form__group">
+                                     <label for="cliente-observacoes">Observações do pedido</label>
+                                     <textarea id="cliente-observacoes" name="observacoes" rows="3" placeholder="Alguma observação especial?"></textarea>
+                                 </div>
+                                 
+                                 <button type="submit" class="btn btn--primary btn--large">
+                                     <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+                                 </button>
+                             </form>
+                         </div>
+                     </div>
+                 </div>
+
+                 <!-- Call to Action -->
+                 <div class="cardapio__cta">
+                     <div class="cta__content">
+                         <h3>
+                             <i class="fas fa-heart"></i> Gostou do nosso cardápio?
+                         </h3>
+                         <p>Entre em contato conosco para mais informações ou faça seu pedido!</p>
+                         <div class="cta__actions">
+                             <a href="index.html#contato" class="btn btn--secondary btn--large">
+                                 <i class="fas fa-phone"></i> Entre em Contato
+                             </a>
+                             <a href="index.html" class="btn btn--secondary btn--large">
+                                 <i class="fas fa-home"></i> Voltar ao Início
+                             </a>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3>Restaurante da Dona Ana</h3>
+                    <p>Sabores tradicionais em ambiente aconchegante</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__section">
+                        <h4>Menu</h4>
+                        <ul>
+                            <li><a href="cardapio.html">Cardápio</a></li>
+                            <li><a href="index.html#galeria">Galeria</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4>Restaurante</h4>
+                        <ul>
+                            <li><a href="index.html#sobre">Sobre</a></li>
+                            <li><a href="index.html#contato">Contato</a></li>
+                            <li><a href="privacidade.html">Política de Privacidade</a></li>
+                            <li><a href="termos.html">Termos de Uso</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2024 Restaurante da Dona Ana. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="#" class="whatsapp-float" id="whatsapp-float" aria-label="Conversar no WhatsApp">
+        <i class="fab fa-whatsapp whatsapp__icon"></i>
+        <span class="whatsapp__badge" id="whatsapp-badge">1</span>
+    </a>
+
+    <!-- Popup de Opções -->
+    <div class="popup-overlay" id="popup-overlay">
+        <div class="popup-content">
+            <div class="popup-header">
+                <h3 class="popup-title" id="popup-title">Nome do Prato</h3>
+                <button class="popup-close" id="popup-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <img class="popup-image" id="popup-image" src="" alt="">
+            
+            <p class="popup-description" id="popup-description">Descrição do prato</p>
+            
+            <div class="popup-options" id="popup-options">
+                <!-- Opções serão inseridas dinamicamente -->
+            </div>
+            
+            <div class="popup-price" id="popup-price">R$ 0,00</div>
+            
+            <div class="popup-actions">
+                <button class="popup-btn popup-btn--secondary" id="popup-cancel">Cancelar</button>
+                <button class="popup-btn popup-btn--primary" id="popup-add">Adicionar ao Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="seo-implementation.js"></script>
+</body>
+</html>
